@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    {% load static %}
+    <head>
+    <title>Admin Dashboard</title>
+
+<style>
+    body {
+    margin: 0;
+    font-family: Arial;
+    display: flex;
+}
+
+.sidebar {
+    width: 220px;
+    background: #111;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    margin: 10px 0;
+    text-decoration: none;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>Zyra Admin</h2>
+    <a href="/dashboard/">Dashboard</a>
+    <a href="/admin/">Django Admin</a>
+</div>
+
+<div class="main">
+    <h1>Dashboard</h1>
+
+    <div class="cards">
+        <div class="card">
+            <h2>Total Products</h2>
+            <p>{{ products }}</p>
+        </div>
+
+        <div class="card">
+            <h2>Total Orders</h2>
+            <p>{{ orders }}</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

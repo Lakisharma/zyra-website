@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanishq-jewellery</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+    <div class="container-fluid m-0 p-0">
+        <header class="first-header">
+            <div class="row m-0">
+                <div class="col-12">
+                    <div class="header-content">
+                        <div class="icon-img">
+                            <button class="toggle-menu type=" button data-bs-toggle="offcanvas"
+                                data-bs-target="#offcanvasExample" aria-controls="offcanvasExample"><i
+                                    class="bi bi-list"></i></button>
+                            <img src="{% static 'img/Zyra logo bg.png' %}" height="50px">
+                        </div>
+                        <div class="search">
+                            <input type="search" placeholder="Search Product">
+                            <div class="d-flex gap-2 ">
+                                <i class="bi bi-camera"></i>
+                                <i class="bi bi-mic mic-rea"></i>
+                            </div>
+
+                        </div>
+                        <div class="icon-head">
+                            <div><a href="#"><i class="bi bi-gem icon-res"></i></a></div>
+                            <div><a href="#"> <i class="bi bi-balloon-heart icon-res"></i></a></div>
+                            <div><a href="#"><i class="bi bi-bag-heart icon-res"></i></a></div>
+                            <div><a href="cart.html"><i class="bi bi-cart"></i></a></div>
+                            <div><a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal"><i
+                                        class="bi bi-person"></i></a></div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <header class="secound-header">
+            <div class="container">
+                <div class="row m-0">
+                    <div class="col-12">
+                        <div class="menu">
+                            <div>
+                                <a href="{% url 'all-jewellery' %}"> <img
+                                        src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw2ee8f0b6/header-mega-menu/thumbnail-icons/all-jewellery-l1.svg"
+                                        height="20px" alt="">
+                                    All jewwllery</a>
+                            </div>
+                            <div>
+                                <a href="Gold.html"><img
+                                        src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw981316d3/header-mega-menu/thumbnail-icons/gold-l1.svg"
+                                        height="20px" alt="">
+                                    Gold</a>
+                            </div>
+                            <div>
+                                <a href="Diamond.html"> <img
+                                        src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dwc45fe833/header-mega-menu/thumbnail-icons/diamond-l1.svg"
+                                        height="20px" alt="">
+                                    Diamond</a>
+                            </div>
+                            <div>
+                                <a href="Earring.html"> <img
+                                        src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw948435f7/header-mega-menu/thumbnail-icons/earrings-l1.svg"
+                                        height="20px" alt="">
+                                    Earrings</a>
+                            </div>
+                            <div>
+                                <a href="Ring.html"> <img
+                                        src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw0bb9456d/header-mega-menu/thumbnail-icons/rings-l1.svg"
+                                        height="20px" alt="">
+                                    Rings</a>
+                            </div>
+                            <div>
+                                <a href="DailyWear.html"> <img
+                                        src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw7a595219/header-mega-menu/thumbnail-icons/dailywear-l1.svg"
+                                        height="20px" alt="">
+                                    Daily Wear</a>
+                            </div>
+                            <div>
+                                <a href="g1.html"> <img
+                                        src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dwcfeb4ccd/gemstone%20resized.png"
+                                        height="20px" alt="">
+                                    Gemstone</a>
+                            </div>
+                            <div>
+                                <a href="Wedding.html"><img
+                                        src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw2983a4ba/header-mega-menu/thumbnail-icons/wedding-l1.svg"
+                                        height="20px" alt="">
+                                    Wedding</a>
+                            </div>
+                            <div>
+                                <a href="Gifting.html"> <img
+                                        src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw63798178/header-mega-menu/thumbnail-icons/gifting-l1.svg"
+                                        height="20px" alt="">
+                                    Gifting</a>
+                            </div>
+                            <div>
+                                <a href="More.html/i"> <img
+                                        src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw93daefac/header-mega-menu/thumbnail-icons/tanishq-logo-more-updated.svg"
+                                        height="20px" alt="">
+                                    More</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </header>
+        <section id="hero">
+            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="{% static 'img/Hero-img/side-1.png' %}" class="d-block w-100" style="height: 100%;"
+                            alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="{% static 'img/Hero-img/side-2.png' %}" class="d-block w-100" style="height: 100%;"
+                            alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="{% static 'img/Hero-img/side-3.png' %}" class="d-block w-100" style="height: 100%;"
+                            alt="...">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+        <section id="Tanishq Collections">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center p-5">
+                        <h1>Zyra Collections</h1>
+                        <p style="opacity: 0.8;">Explore our newly launched collection</p>
+                    </div>
+                </div>
+                <div class="row m-0">
+                    <div class="col-lg-6 col-md-6 col-12 ">
+                        <div class="mt-3"><img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw6c213aaf/homepage/tanishq-collections/floral-bloom-desktop.jpg"
+                                alt="" height="100%" width="100%" style="border-radius: 10px;"></div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-12 ">
+                        <div class="mt-3"><img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwfba22b76/homepage/tanishq-collections/stunning-every-ear.jpg"
+                                alt="" height="100%" width="100%" style="border-radius: 10px;"></div>
+                        <div class="mt-2"><img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwc1503f8f/homepage/tanishq-collections/wedding-gifts.jpg"
+                                alt="" height="100%" width="100%" style="border-radius: 10px;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="product">
+            <div class="conatiner">
+                <div class="row m-0">
+                    <div class="col-12">
+                        <form method="POST" enctype="multipart/form-data">
+                            {% csrf_token %}
+
+                            <input type="text" name="name" placeholder="Product Name"><br><br>
+                            <input type="number" name="price" placeholder="Price"><br><br>
+
+                            <input type="file" name="image"><br><br>
+
+                            <button type="submit">Add Product</button>
+                        </form>
+                    </div>
+                    <div class="col-12">
+                        {% load static %}
+
+                        <h1>Our Products</h1>
+
+                        <div class="products">
+                            {% for product in products %}
+                            <div class="card">
+                                <img src="{{ product.image.url }}" class="product" width="200">
+                                <h3>{{ product.name }}</h3>
+                                <p>₹{{ product.price }}</p>
+                                <p>{{ product.description }}</p>
+                            </div>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    <div>
+                        {% if product.image %}
+                        <img src="{{ product.image.url }}" width="200">
+                        {% else %}
+                        <img src="{% static 'images/default.png' %}">
+                        {% endif %}
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="FindYourperfectmatch">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center p-5">
+                        <h1>Find Your Perfect Match</h1>
+                        <p style="opacity: 0.8;">Shop by Categories</p>
+                    </div>
+                </div>
+                <div class="row m-0">
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div>
+                            <a href="Earring.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwa0e3f2e8/homepage/shopByCategory/earrings-25-11-25.jpg"
+                                    height="100%" width="100%" style="border-radius: 10px;" alt="">
+                            </a>
+                            <div class="p-3 text-center">
+                                <a href="Earring.html" class="nav-link fs-5 fw-bold">Earrings</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div>
+                            <a href="Ring.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwdd52311e/homepage/shopByCategory/ring-3-4-26.jpg"
+                                    height="100%" width="100%" style="border-radius: 10px;" alt="">
+                            </a>
+                            <div class="p-3 text-center">
+                                <a href="Ring.html" class="nav-link fs-5 fw-bold">Finger Rings</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div>
+                            <a href="Diamond.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw49078ca4/homepage/shopByCategory/pendants-3-4-26.jpg"
+                                    height="100%" width="100%" style="border-radius: 10px;" alt="">
+                            </a>
+                            <div class="p-3 text-center">
+                                <a href="Diamond.html" class="nav-link fs-5 fw-bold">Pendan</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div>
+                            <a href="Mangalsutra.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwc8444991/homepage/shopByCategory/mangalsutra-3-4-26.jpg"
+                                    height="100%" width="100%" style="border-radius: 10px;" alt="">
+                            </a>
+                            <div class="p-3 text-center">
+                                <a href="Mangalsutra.html" class="nav-link fs-5 fw-bold">Mangalsutra</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div>
+                            <a href="Bracelets.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw495a937b/homepage/shopByCategory/bracelets-3-4-26.jpg"
+                                    height="100%" width="100%" style="border-radius: 10px;" alt="">
+                            </a>
+                            <div class="p-3 text-center">
+                                <a href="Bracelets.html" class="nav-link fs-5 fw-bold">Bracelets</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div>
+                            <a href="Bangeles.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw55713d35/homepage/shopByCategory/bangles-3-4-26.jpg"
+                                    height="100%" width="100%" style="border-radius: 10px;" alt="">
+                            </a>
+                            <div class="p-3 text-center">
+                                <a href="Bangeles.html" class="nav-link fs-5 fw-bold">Bangles</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div>
+                            <a href="Chains.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dweb159955/homepage/shopByCategory/chains-3-4-26.jpg"
+                                    height="100%" width="100%" style="border-radius: 10px;" alt="">
+                            </a>
+                            <div class="p-3 text-center">
+                                <a href="Chains.html" class="nav-link fs-5 fw-bold">Chains</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div>
+                            <a href="viewall.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw811a2edc/homepage/shopByCategory/all-jew-cat.jpg"
+                                    height="100%" width="100%" style="border-radius: 10px;" alt="">
+                            </a>
+                            <div class="p-3 text-center">
+                                <a href="viewall.html" class="nav-link fs-5 fw-bold">View All</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="FindYourperfectmatch">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center p-5">
+                        <h1>Trending Now</h1>
+                        <p style="opacity: 0.8;">Jewellery pieces everyone’s eyeing right now</p>
+                    </div>
+                </div>
+                <div class="row m-0">
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div>
+                            <a href="Occusion.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw04fafb24/homepage/trendingNow/auspicious-trending.jpg  "
+                                    height="100%" width="100%" style="border-radius: 10px;" alt="">
+                            </a>
+                            <div class="p-3 text-center">
+                                <a href="Occusion.html" class="nav-link fs-5 fw-bold">Auspicious Occasion</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div>
+                            <a href="Gifting-jewellery.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwd7004c0d/homepage/trendingNow/gifting.jpg"
+                                    height="100%" width="100%" style="border-radius: 10px;" alt="">
+                            </a>
+                            <div class="p-3 text-center">
+                                <a href="Gifting-jewellery.html" class="nav-link fs-5 fw-bold">Gifting Jewellery</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div>
+                            <a href="akshaya-tritiya.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwa7665e16/homepage/trendingNow/akshaya-tritiya.jpg"
+                                    height="100%" width="100%" style="border-radius: 10px;" alt="">
+                            </a>
+                            <div class="p-3 text-center">
+                                <a href="akshaya-tritiya.html" class="nav-link fs-5 fw-bold">akshaya-tritiya</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="Tanishq-World">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center p-5">
+                        <h1>Zyra World</h1>
+                        <p style="opacity: 0.8;">A companion for every occasion</p>
+                    </div>
+                </div>
+                <div class="row m-0">
+                    <div class="col-lg-6 col-md-6 col-12">
+
+                        <div class="Wedding">
+                            <a href="Wedding.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw770a9bca/homepage/tanishq-pillars/tw-nt-wedding-desktop.jpg"
+                                    height="100%" width="100%" style="border-radius: 20px;" alt="">
+                            </a>
+                            <p>Wedding</p>
+                        </div>
+                        <div class="Wedding mt-3">
+                            <a href="Gold.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw60988e8b/homepage/tanishq-pillars/tw-nt-gold-desktop.jpg"
+                                    height="100%" width="100%" style="border-radius: 20px;" alt="">
+                            </a>
+                            <p>Gold</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-12">
+                        <div class="Wedding">
+                            <a href="Diamond.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw1f6a4391/homepage/tanishq-pillars/fod-diamond-desktop.jpg"
+                                    height="100%" width="100%" style="border-radius: 20px;" alt="">
+                            </a>
+                            <p>Diamond</p>
+                        </div>
+                        <div class="Wedding mt-3">
+                            <a href="DailyWear.html" class="nav-link">
+                                <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw0f91b4a3/homepage/tanishq-pillars/ai-dailywear-desktop.jpg"
+                                    height="100%" width="100%" style="border-radius: 20px;" alt="">
+                            </a>
+                            <p>dailywear</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="NewArrivals">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 d-flex flex-column p-5">
+                        <h1 class="text-white">New Arrivals <span class="button-new"><img
+                                    src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw631366a1/homepage/diamond-logo.png"
+                                    alt="">500+ New Items</span></h1>
+                        <p class="text-white">New Arrivals Dropping Daily, Monday through Friday. Explore the Latest
+                            Launches Now!</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6 col-md-6 col-12">
+                        <div class="silver-idol mt-3">
+                            <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw072cbafb/homepage/new-arrivals/silver-idol.jpg"
+                                height="100%" width="100%" alt="">
+                            <p>silver-idol</p>
+                        </div>
+
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-12">
+                        <div class="silver-idol mt-3">
+                            <img src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw7443947f/homepage/new-arrivals/station-mangalsutra.jpg"
+                                height="100%" width="100%" alt="">
+                            <p>silver-idol</p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="card-slider">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center p-5">
+                        <h1>Styling 101 With Diamonds</h1>
+                        <p style="opacity: 0.8;">Trendsetting diamond jewellery suited for every occasion</p>
+                    </div>
+                </div>
+                <div class="row m-0">
+                    <div class="col-12 slider-card">
+                        <swiper-container class="mySwiper" effect="cards" grab-cursor="true">
+                            <swiper-slide><video src="{% static 'img/slider video-1.mp4' %}" autoplay loop
+                                    muted></video></swiper-slide>
+                            <swiper-slide><video src="{% static 'img/slider video-1.mp4' %}" autoplay loop
+                                    muted></video></swiper-slide>
+                            <swiper-slide><video src="{% static 'img/slider video-1.mp4' %}" autoplay loop
+                                    muted></video></swiper-slide>
+                            <swiper-slide><video src="{% static 'img/slider video-1.mp4' %}" autoplay loop
+                                    muted></video></swiper-slide>
+
+                        </swiper-container>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="Tanishq-Assurance">
+
+            <div class="container-fluid mt-5">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6 col-12 T-A-text">
+                        <p>Zyra <span>Assurance </span></p>
+                        <p class="fs-5">Crafted by experts, cherished by you</p>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-12 T-A-icon">
+                        <div>
+                            <div class="text-center">
+                                <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw4bdb239f/homepage/assurance/tanishq-quality-crafting.svg"
+                                    alt="">
+                            </div>
+                            <div class="text-center mt-3" style="line-height: 8px;">
+                                <p>Quality </p>
+                                <p class="fs-5" style="opacity: 0.8;">Craftasmanship</p>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-center">
+                                <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw414b95df/homepage/assurance/tanishq-ethically-sourced.svg"
+                                    alt="">
+                            </div>
+                            <div class="text-center mt-3" style="line-height: 8px;">
+                                <p>Ethically </p>
+                                <p>Sourced</p>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-center">
+                                <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dweb2d8253/homepage/assurance/tanishq-transparency.svg"
+                                    alt="">
+                            </div>
+                            <div class="text-center mt-3" style="line-height: 8px;">
+                                <p>100%</p>
+                                <p>Transparency</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <section id="Exchange-Program">
+            <div class="container mt-5">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <h1>Exchange Program</h1>
+                        <p style="opacity: 0.8;" class="fs-4">Trusted by 2.8M+ families</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid">
+                <div class="row m-0">
+                    <div class="col-12">
+                        <video src="https://staticimg.tanishq.co.in/videos/ge-dt.mp4" autoplay muted loop controls
+                            height="100%" width="100%"></video>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-fluid">
+                <div class="row m-0">
+                    <div class="col-12">
+                        <div class="video-desc">
+                            <div><img
+                                    src="https://www.tanishq.co.in/on/demandware.static/Sites-Tanishq-Site/-/default/dw3ef22ea9/images/borderflowericon.svg"
+                                    alt=""></div>
+                            <div>
+                                <p>Trust us to be part of your precious moments and to deliver jewellery that you'll
+                                    cherish forever.</p>
+                            </div>
+                            <div><img
+                                    src="https://www.tanishq.co.in/on/demandware.static/Sites-Tanishq-Site/-/default/dw3ef22ea9/images/borderflowericon.svg"
+                                    alt=""></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container">
+                <div class="row m-0">
+                    <div class="col-lg-3 col-md-3 col-12">
+                        <div class="p-5">
+                            <div class="text-center"><img
+                                    src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwd2ac5b8e/homepage/assurance/tanishq-exchange-logo.svg"
+                                    alt=""></div>
+                            <div style="line-height: 8px;" class="mt-3 fw-bold text-center fs-5">
+                                <p>Zyra</p>
+                                <p>Exchange</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-12">
+                        <div class="p-5">
+                            <div class="text-center"><img
+                                    src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw346e1c29/homepage/assurance/tanishq-purity-logo.svg"
+                                    alt=""></div>
+                            <div style="line-height: 8px;" class="mt-3 fw-bold text-center fs-5">
+                                <p>The Purity</p>
+                                <p>Guarantee</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-12">
+                        <div class="p-5">
+                            <div class="text-center"><img
+                                    src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw8fc1a591/homepage/assurance/tanishq-trust-logo.svg"
+                                    alt=""></div>
+                            <div style="line-height: 20px;" class="mt-3 fw-bold text-center fs-5">
+                                <p>Complete Transparency</p>
+                                <p>and Trust</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-12">
+                        <div class="p-5">
+                            <div class="text-center"><img
+                                    src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwbedd999e/homepage/assurance/tanishq-lifetime-logo.svg"
+                                    alt=""></div>
+                            <div style="line-height: 8px;" class="mt-3 fw-bold text-center fs-5">
+                                <p>Lifetime</p>
+                                <p>Maintenance</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- no link -->
+        <section id="Curated-For-You">
+            <div class="container mt-2">
+                <div class="row ">
+                    <div class="col-12 text-center">
+                        <h1>Curated For You</h1>
+                        <p style="opacity: 0.8;" class="fs-4">Shop By Gender</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 col-md-4 col-12">
+                        <div>
+                            <a href="#"><img
+                                    src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw811805ad/homepage/ShopByGender/sbg-women.jpg"
+                                    alt="" height="100%" width="100%"></a>
+                            <p class="text-center p-3 fs-5">Women jewellery</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-12">
+                        <div>
+                            <a href="#"><img
+                                    src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwe6fec18e/homepage/ShopByGender/sbg-men.jpg"
+                                    alt="" height="100%" width="100%"></a>
+                            <p class="text-center p-3 fs-5">Men jewellery</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-12">
+                        <div>
+                            <a href="#"><img
+                                    src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw1e976d94/homepage/ShopByGender/sbg-kids.jpg"
+                                    alt="" height="100%" width="100%"></a>
+                            <p class="text-center p-3 fs-5">kids jewellery</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="GiftOfChoice">
+            <div class="container">
+                <div class="row m-0">
+                    <div class="col-lg-6 col-md-6 col-12 mt-2">
+                        <div class="gift">
+                            <div class="row-gif"></div>
+                            <div class="col-gif"></div>
+                            <div class="img-gif"><img
+                                    src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw1d068ab8/homepage/homepage-exchange/gifticon.svg"
+                                    alt=""></div>
+
+                            <div class="gift-1">
+                                <div>
+                                    <p class="gparal1">#GiftOfChoice</p>
+                                    <p class="gparal2">Breathtaking gifts for your loved one’s</p>
+                                    <p class="gparal3">STARTING AT ₹10,000</p>
+
+                                </div>
+                                <div><button class="gbutton">Explore Now <i class="bi bi-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-12 mt-2">
+                        <div class="card-tanishq d-flex  justify-content-center flex-column gap-2 p-5">
+                            <div><img
+                                    src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw87ab5ff8/homepage/homepage-exchange/home-exchange-icon.svg"
+                                    alt=""></div>
+                            <div class="fs-1">Exchange your Old Gold for 100% Value!</div>
+                            <div>Unlock full value for your old gold today with <br> our <span class="fw-bold">Exchange
+                                    Program !</span></div>
+                            <div>
+                                <button class="gbutton">Know More <i class="bi bi-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- no link -->
+        <section id="Tanishq-Experience">
+            <div class="container">
+                <div class="row m-0 mt-4">
+                    <div class="col-12 text-center">
+                        <h1>Zyra Experience</h1>
+                        <p style="opacity: 0.8;">Find a Boutique or Book a Consultation</p>
+                    </div>
+                </div>
+                <div class="row m-0">
+                    <div class="col-lg-4 col-md-4 col-12">
+                        <div><a href="#"><img
+                                    src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw93bac46c/homepage/tanishq-experience/store-locator.jpg"
+                                    height="100%" width="100%" alt=""></a></div>
+                        <div class="text-center fs-5 mt-2">Visit our Store</div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-12">
+                        <div><a href="#"><img
+                                    src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwa5fbf111/homepage/tanishq-experience/book-an-appointment.jpg"
+                                    height="100%" width="100%" alt=""></a></div>
+                        <div class="text-center fs-5 mt-2">book-an-appointment</div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-12">
+                        <div><a href="#"><img
+                                    src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwa5fbf111/homepage/tanishq-experience/book-an-appointment.jpg"
+                                    height="100%" width="100%" alt=""></a></div>
+                        <div class="text-center fs-5 mt-2">Talk to An Expert</div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-12">
+                        <div><a href="#"><img
+                                    src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw52758e7c/homepage/tanishq-experience/Digigold.jpg"
+                                    height="100%" width="100%" alt=""></a></div>
+                        <div class="text-center fs-5 mt-2">Digigold</div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-12">
+                        <div><a href="#"><img
+                                    src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dwbf8657ec/homepage/tanishq-experience/blogs.jpg"
+                                    height="100%" width="100%" alt=""></a></div>
+                        <div class="text-center fs-5 mt-2">Blogs</div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-12">
+                        <div><a href="#"><img
+                                    src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw8c17e244/homepage/tanishq-experience/jewellery-care-guide.jpg"
+                                    height="100%" width="100%" alt=""></a></div>
+                        <div class="text-center fs-5 mt-2">Jewellery Guide</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer id="footer">
+            <div class="container">
+                <div class="row m-0 p-5">
+                    <div class="col-lg-3 col-md-6 col-12 p-4">
+                        <div>
+                            <img src="{% static 'img/Zyra logo bg.png' %}" height="200px" alt="">
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12 p-4 footer-content">
+                        <div>
+                            <div class="text-white fs-4">
+                                Useful Links
+                            </div>
+                            <div><a href="#" class="nav-link text-white"> Delivery infromation</a></div>
+                            <div><a href="#" class="nav-link text-white"> infenational Shipping</a></div>
+                            <div><a href="#" class="nav-link text-white">Payment Options</a></div>
+                            <div><a href="#" class="nav-link text-white">Track Your Order</a></div>
+                            <div><a href="#" class="nav-link text-white">Returns</a></div>
+                            <div><a href="#" class="nav-link text-white">Find a Store</a></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12 p-4 footer-content">
+                        <div>
+                            <div class="fs-4 text-white">infromation</div>
+                            <div><a href="#" class="nav-link text-white">Blogs</a></div>
+                            <div><a href="#" class="nav-link text-white"> Offers & Contest Detalis</a></div>
+                            <div><a href="#" class="nav-link text-white">Help & FAQs</a></div>
+                            <div><a href="#" class="nav-link text-white">About Tanishq</a></div>
+
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12 p-4 footer-content">
+                        <div>
+                            <div class="fs-4 text-white">Contact Us </div>
+                            <div><a href="#" class="nav-link text-white">+91-9919208087</a></div>
+                            <div class="fs-4 text-white">Chat With Us</div>
+                            <div><a href="#" class="nav-link text-white">+91-9919208087</a></div>
+
+                        </div>
+                    </div>
+                </div>
+                <hr class="text-white">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="text-white text-center Social-icon">
+                            <span class="fs-4 text-center">Social</span>
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                            <a href="#"><i class="bi bi-youtube"></i></a>
+
+
+                        </div>
+                    </div>
+                </div>
+                <hr class="text-white">
+                <div class="row">
+                    <div class="col-12 payment-icon">
+                        <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw7b8761e0/images/footer/footer-visa.svg"
+                            alt="">
+                        <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw567d438d/images/footer/footer-mastercard.svg"
+                            alt="">
+                        <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw567d438d/images/footer/footer-mastercard.svg"
+                            alt="">
+                        <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw5e3e7fa9/images/footer/footer-paypal.svg"
+                            alt="">
+                        <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw5e3e7fa9/images/footer/footer-paypal.svg"
+                            alt="">
+                        <img src="https://www.tanishq.co.in/on/demandware.static/-/Library-Sites-TanishqSharedLibrary/default/dw54f98ea5/images/footer/footer-americanexpress.svg"
+                            alt="">
+                    </div>
+                </div>
+                <hr class="text-white">
+                <div class="row">
+                    <div class="col-12 text-center text-white">
+                        <div>&copy; All Rights Reserved. Developed By Team <a href="#" class="nav-link">DigiCoder</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample"
+            aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasExampleLabel"><img src="assets/img/Zyra logo bg.png"
+                        height="40px" alt=""></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="menu-res">
+                    <div>
+                        <a href="All-jewellery.html"> <img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw2ee8f0b6/header-mega-menu/thumbnail-icons/all-jewellery-l1.svg"
+                                height="20px" alt="">
+                            All jewwllery</a>
+                    </div>
+                    <div>
+                        <a href="Gold.html"><img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw981316d3/header-mega-menu/thumbnail-icons/gold-l1.svg"
+                                height="20px" alt="">
+                            Gold</a>
+                    </div>
+                    <div>
+                        <a href="Diamond.html"> <img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dwc45fe833/header-mega-menu/thumbnail-icons/diamond-l1.svg"
+                                height="20px" alt="">
+                            Diamond</a>
+                    </div>
+                    <div>
+                        <a href="Earring.html"> <img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw948435f7/header-mega-menu/thumbnail-icons/earrings-l1.svg"
+                                height="20px" alt="">
+                            Earrings</a>
+                    </div>
+                    <div>
+                        <a href="Ring.html"> <img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw0bb9456d/header-mega-menu/thumbnail-icons/rings-l1.svg"
+                                height="20px" alt="">
+                            Rings</a>
+                    </div>
+                    <div>
+                        <a href="DailyWear.html"> <img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw7a595219/header-mega-menu/thumbnail-icons/dailywear-l1.svg"
+                                height="20px" alt="">
+                            Daily Wear</a>
+                    </div>
+                    <div>
+                        <a href="g1.html"> <img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dwcfeb4ccd/gemstone%20resized.png"
+                                height="20px" alt="">
+                            Gemstone</a>
+                    </div>
+                    <div>
+                        <a href="Wedding.html"><img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw2983a4ba/header-mega-menu/thumbnail-icons/wedding-l1.svg"
+                                height="20px" alt="">
+                            Wedding</a>
+                    </div>
+                    <div>
+                        <a href="Gifting.html"> <img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw63798178/header-mega-menu/thumbnail-icons/gifting-l1.svg"
+                                height="20px" alt="">
+                            Gifting</a>
+                    </div>
+                    <div>
+                        <a href="More.html"> <img
+                                src="https://www.tanishq.co.in/on/demandware.static/-/Sites-Tanishq-site-catalog/default/dw93daefac/header-mega-menu/thumbnail-icons/tanishq-logo-more-updated.svg"
+                                height="20px" alt="">
+                            More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content bg-primary-subtle">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Registration/login From</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+
+                        <div class="mt-3" id="register">
+                            <h1>Register</h1>
+                            <form action="">
+                                <div class="form-floating mb-3">
+                                    <input type="text" class="form-control" id="floatingInput" placeholder="First name">
+                                    <label for="floatingInput">Full Name</label>
+                                </div>
+
+                                <div class="form-floating mb-3">
+                                    <input type="email" class="form-control" id="floatingInput"
+                                        placeholder="name@example.com">
+                                    <label for="floatingInput">Email address</label>
+                                </div>
+                                <div class="form-floating">
+                                    <input type="password" class="form-control" id="floatingPassword"
+                                        placeholder="Password">
+                                    <label for="floatingPassword">Password</label>
+                                </div>
+                                <button class="btn btn-primary float-end mt-3 w-100 p-2">submit</button>
+                            </form>
+                            <p>Already have your Account <span class="text-primary" style="cursor: pointer;"
+                                    onclick="Lopen()">Login</span></p>
+                        </div>
+
+
+
+
+
+                        <div class="mt-3" id="login">
+                            <h1>Login</h1>
+                            <form action="">
+                                <div class="form-floating mb-3">
+                                    <input type="email" class="form-control" id="floatingInput"
+                                        placeholder="name@example.com">
+                                    <label for="floatingInput">Email address</label>
+                                </div>
+                                <div class="form-floating">
+                                    <input type="password" class="form-control" id="floatingPassword"
+                                        placeholder="Password">
+                                    <label for="floatingPassword">Password</label>
+                                </div>
+
+                                <button class="btn btn-primary float-end mt-3 w-100 p-2">submit</button>
+                            </form>
+                            <p>Have your not account ? <span class="text-primary" style="cursor: pointer;"
+                                    onclick="Ropen()">Register</span></p>
+                        </div>
+
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+    <!-- card slider js -->
+    <script src="assets/js/javascript.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="{% static 'js/javascript.js' %}"></script>
+
+</body>
+
+</html>
